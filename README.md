@@ -23,8 +23,8 @@ This website announces a product in development. Final app privacy/terms, operat
 
 ## Custom domain
 
-The website targets `hearthhomehealth.com`, the domain registered through Squarespace Domains. `docs/CNAME` declares that domain for GitHub Pages. Canonical URLs, the sitemap, robots.txt, and the 404 page's base URL use `https://hearthhomehealth.com/`.
+The website is live at `https://hearthhomehealth.com/`. GitHub Pages enforces HTTPS, and `www.hearthhomehealth.com` redirects to the same page on the primary domain. `docs/CNAME`, canonical links, the sitemap, robots.txt, and the 404 page use the primary domain.
 
-The domain connection requires GitHub Pages settings, Squarespace DNS records, and an issued HTTPS certificate. These source changes do not establish that DNS propagation or HTTPS verification has completed. Preserve existing mail and authentication records when updating website DNS.
+Squarespace manages the DNS records. The four apex A records point to GitHub Pages, and the `www` CNAME points to `joshginz.github.io`. Keep the GitHub ownership verification TXT record and the email records when maintaining website DNS.
 
 GitHub's [Pages publishing documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) describes the branch and folder settings.
