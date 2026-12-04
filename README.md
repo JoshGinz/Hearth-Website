@@ -1,6 +1,6 @@
 # Hearth website
 
-The public product website for Hearth, a homeowner app in development.
+The public product website for Hearth, a home-maintenance and appliance-record app.
 
 **Website:** https://hearthhomehealth.com/
 
@@ -14,12 +14,12 @@ Run `python -m http.server 4178 --directory docs` from this repository, then ope
 
 ## Content
 
-- Product introduction, About, Help & FAQs, and a website privacy notice.
+- Product introduction, About, Support & FAQs, app and website privacy, Terms, account deletion, and billing help.
 - A custom 404 page with an absolute base URL so links work for nested missing paths.
 - Responsive layouts, semantic headings, keyboard focus, and reduced-motion support.
-- All illustrations and styles are local. No tracking scripts, contact forms, account sign-in, or payments.
+- All illustrations, motion clips, and styles are local. No tracking scripts, contact forms, account sign-in, or payments.
 
-This website announces a product in development. Final app privacy/terms, operational support/deletion contacts, and store download links are separate launch work. Do not publish internal legal drafts or claim verified company registration without confirming the facts.
+Add the App Store download links to the homepage, About, and Support only after the public listing for App Store ID 6832751461 resolves. Keep public contact information limited to approved business details and never commit private review materials or credentials.
 
 ## Custom domain
 

@@ -1,0 +1,9 @@
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes hearth-enter { from { opacity:.44; transform:translateY(9px); } to { opacity:1; transform:translateY(0); } }
+  .launch-hero .hero-copy > * { animation:hearth-enter .52s cubic-bezier(.2,.65,.3,1) both; }
+  .launch-hero .hero-copy h1 { animation-delay: .08s; }
+  .launch-hero .launch-lede { animation-delay: .12s; }
+  .launch-hero .launch-actions { animation-delay: .16s; }
+  .launch-hero .launch-caption, .hero-photo { animation:hearth-enter .6s cubic-bezier(.2,.65,.3,1) .17s both; }
+  .routine-cards article.motion-enter { animation:hearth-enter .48s cubic-bezier(.2,.65,.3,1) both; }
+}

@@ -281,3 +281,22 @@ a { text-underline-offset: 4px; }
 
 
 .nav a[aria-current="page"] { color: var(--ember-600); text-decoration: underline; text-underline-offset: 6px; }
+
+/* Launch review additions */
+.preview-note { background: var(--sage-50); color: var(--ink-700); border-bottom: 1px solid var(--border-default); }
+.preview-note .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:.25rem 1rem; padding-block:.55rem; font-size:.9rem; }
+.preview-note a, .doc a:not(.button) { color:var(--ember-700); text-decoration:underline; text-underline-offset:.16em; }
+.review-separator { margin-inline:.2em; }
+.doc h2 { scroll-margin-top:1.25rem; }
+.doc .updated { color:var(--ink-500); margin-bottom:1.35rem; }
+.doc ol { padding-left:1.5rem; }
+.review-toc { display:flex; flex-wrap:wrap; gap:.4rem 1.25rem; padding:1rem; border:1px solid var(--border-default); border-radius:.65rem; background:var(--bg-raised); }
+.resource-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.8rem; margin-block:1.75rem; }
+.resource-grid a { display:block; min-width:0; padding:1rem; background:var(--bg-raised); border:1px solid var(--border-default); border-radius:.75rem; }
+.resource-grid strong, .resource-grid span { display:block; }
+.resource-grid span { color:var(--ink-700); margin-top:.25rem; font-size:.95rem; }
+.provider-list dt { font-weight:650; margin:1rem 0 .2rem; }
+.provider-list dd { margin:0 0 .6rem; max-width:65ch; }
+.site-footer .links { row-gap:.45rem; }
+.site-footer .links a[aria-current=page] { text-decoration:underline; text-underline-offset:.2em; }
+@media (max-width: 580px) { .resource-grid { grid-template-columns:1fr; gap:.6rem; } }
